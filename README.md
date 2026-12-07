@@ -23,15 +23,15 @@ forge test --seed=42
 ```
 
 GitHub Actions runs on pushes, pull requests and manual dispatches. It installs
-the pinned March 0.5.0 release, checks/builds this package, and runs debug/release
+the pinned March 0.9.0 release, checks/builds this package, and runs debug/release
 tests and properties. finance-core is installed from ForgePM using `forge.lock`.
 Compile-time contract checks run with Z3.
 
 Exact, immutable double-entry accounting for March, depending on the published
 `finance-core` 0.1.0 package.
 
-March 0.5.0 is pinned in `.march-version`. Install it with
-`forge toolchain install v0.5.0`; confirm resolution with `forge toolchain which`.
+March 0.9.0 is pinned in `.march-version`. Install it with
+`forge toolchain install v0.9.0`; confirm resolution with `forge toolchain which`.
 
 | Module | Responsibility |
 | --- | --- |

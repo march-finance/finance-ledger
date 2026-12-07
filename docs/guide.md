@@ -1,6 +1,6 @@
 # finance-ledger guide
 
-Immutable, exact double-entry journals for March 0.5.0.
+Immutable, exact double-entry journals for March 0.9.0.
 This guide covers ledger operations only, without crypto or serialization.
 
 ## Install
@@ -14,8 +14,8 @@ finance-ledger = "0.1.0"
 ```
 
 Run `forge deps` and commit your application's lockfile. The examples use core
-types directly, so declare core explicitly. Pin `.march-version` to `v0.5.0`;
-install with `forge toolchain install v0.5.0`.
+types directly, so declare core explicitly. Pin `.march-version` to `v0.9.0`;
+install with `forge toolchain install v0.9.0`.
 
 ## Quickstart: post, retry, reverse
 
